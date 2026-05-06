@@ -3,11 +3,17 @@
  * Chuyển đổi từ Apps Script sang Firebase
  */
 
-// Firebase Configuration - Replace with your Firebase config
+// Firebase Configuration
 const firebaseConfig = {
-  // ← Bạn cần điền thông tin Firebase của bạn ở đây
-  // Lấy từ Firebase Console → Project Settings
+  apiKey: "AIzaSyDya6Y-0mqKIm005UKZOFKc15dBauWuKE4",
+  authDomain: "r-net-internal-app.firebaseapp.com",
+  projectId: "r-net-internal-app",
+  storageBucket: "r-net-internal-app.firebasestorage.app",
+  messagingSenderId: "41610361759",
+  appId: "1:41610361759:web:291b9843cf3d9911c8dbaa"
 };
+
+const API_URL = "https://us-central1-r-net-internal-app.cloudfunctions.net/api";
 
 // Initialize Firebase
 firebase.initializeApp(firebaseConfig);
